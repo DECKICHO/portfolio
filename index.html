@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deckicho Nzoche Ahoua | IT Support &amp; SOC Analyst (Security+)</title>
+  <meta name="description" content="CompTIA Security+ certified IT Support and SOC Analyst candidate near St. Louis. Hands-on labs in Active Directory and Splunk. Bilingual English/French.">
+  <meta property="og:title" content="Deckicho Nzoche Ahoua | IT Support &amp; SOC Analyst">
+  <meta property="og:description" content="Security+ certified. Hands-on Active Directory and Splunk SIEM labs with full write-ups.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f7b6c'/><text x='50%25' y='56%25' text-anchor='middle' font-family='Segoe UI,Arial' font-size='30' font-weight='700' fill='white'>DN</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top">Deckicho Nzoche Ahoua</a>
+    <ul>
+      <li><a class="link" href="#about">About</a></li>
+      <li><a class="link" href="#projects">Projects</a></li>
+      <li><a class="link" href="#skills">Skills</a></li>
+      <li><a class="link" href="#experience">Experience</a></li>
+      <li><a class="link" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">IT Support · Help Desk · SOC Analyst Tier 1</p>
+      <h1>Deckicho Nzoche Ahoua</h1>
+      <p class="tagline">CompTIA Security+ certified. I build home labs to practice real IT and security work, and I document everything I do.</p>
+      <ul class="badges">
+        <li>CompTIA Security+</li>
+        <li>St. Louis area · open to remote</li>
+        <li>English &amp; French</li>
+        <li>Military spouse</li>
+      </ul>
+      <div class="cta">
+        <a class="btn btn-primary" href="#projects">See my projects</a>
+        <a class="btn btn-ghost" href="Deckicho-Nzoche-Ahoua-Resume.pdf" download>Download resume (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <h2>About me</h2>
+        <p>Hello, I'm Deckicho. I earned my CompTIA Security+ certification in 2026 and completed the Onward to Opportunity cybersecurity program through Syracuse University. I'm looking for my first role in IT support or in a Security Operations Center (SOC).</p>
+        <p>Before IT, I worked in customer service, in warehouse operations at Amazon Air, DHL and Cardinal Health, and part-time as a legal consultant. That work taught me to stay calm and clear with people who need help, to follow procedures exactly, and to read the fine print.</p>
+        <p>To build hands-on skills, I set up my own lab: a Windows domain with Active Directory, connected to Splunk. I practice the tickets a help desk gets every day and investigate attacks the way a SOC analyst does. When something breaks, I troubleshoot it step by step and write down what I learned.</p>
+        <p>I'm a military spouse based near St. Louis, so I value remote work and employers with a national footprint. I'm also open to hybrid and on-site roles in the St. Louis area.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Target roles</dt><dd>Help Desk / IT Support, SOC Analyst Tier 1</dd></div>
+        <div><dt>Certification</dt><dd>CompTIA Security+ (2026)</dd></div>
+        <div><dt>Location</dt><dd>Scott AFB, IL (St. Louis area)</dd></div>
+        <div><dt>Work</dt><dd>Remote, hybrid or on-site</dd></div>
+        <div><dt>Authorization</dt><dd>Authorized to work in the U.S., no sponsorship needed</dd></div>
+        <div><dt>Languages</dt><dd>English (professional), French (native)</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="alt">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="section-intro">Two home labs, built and documented in December 2026. Each one has a full write-up on GitHub, with screenshots, the problems I hit, and how I fixed them.</p>
+
+      <!-- Project 2 -->
+      <article class="project">
+        <div class="project-head">
+          <span class="tag">SOC · SIEM</span>
+          <h3>SIEM Investigation Lab: detecting a password attack with Splunk</h3>
+          <p>I sent the security logs from my domain controller to Splunk, simulated a password attack against my own lab accounts, investigated it like a SOC analyst, and wrote an incident report.</p>
+        </div>
+        <div class="project-body">
+          <div>
+            <h4>What I did</h4>
+            <ul>
+              <li>Installed Splunk and deployed the <strong>Universal Forwarder</strong> on a Windows Server 2022 domain controller.</li>
+              <li>Found and fixed <strong>audit-policy gaps</strong>, so failed logins and account lockouts were actually recorded.</li>
+              <li>Investigated with Splunk searches (Event IDs <strong>4771, 4768, 4740</strong>): built a timeline and identified a <strong>password spray</strong>, a <strong>brute-force</strong> lockout, and a <strong>successful login after failures</strong>.</li>
+              <li>Wrote an <strong>incident report</strong> with impact and recommended actions.</li>
+              <li>Built a <strong>detection alert</strong> and a <strong>dashboard</strong>, and documented the alert's blind spot.</li>
+            </ul>
+            <p class="story"><strong>Problem I solved:</strong> my change to turn on failed-login logging quietly turned off other logging, including lockouts. I noticed because an expected event was missing, confirmed it with <code>auditpol</code>, and set a full audit baseline.</p>
+            <ul class="chips">
+              <li>Splunk</li><li>SPL</li><li>Windows Event Logs</li><li>Audit Policy</li><li>Incident Response</li>
+            </ul>
+            <a class="btn btn-outline" href="https://github.com/DECKICHO/splunk-siem-investigation-lab" target="_blank" rel="noopener">Read the full write-up on GitHub →</a>
+          </div>
+          <div class="shots">
+            <figure>
+              <img src="img/splunk-dashboard.png" alt="Splunk dashboard 'Domain Login Security' with failed logins over time, failed logins by account, account lockouts and failed logins by source computer" loading="lazy" width="1850" height="1085">
+              <figcaption>My Splunk dashboard: failed logins over time, by account, lockouts and source computer.</figcaption>
+            </figure>
+            <figure>
+              <img src="img/splunk-success-after-failures.png" alt="Splunk search results showing four failed logins followed by a successful login for one account" loading="lazy">
+              <figcaption>The key finding: four failures, then a successful login.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 1 -->
+      <article class="project">
+        <div class="project-head">
+          <span class="tag">Help Desk · Active Directory</span>
+          <h3>Active Directory Help Desk Lab</h3>
+          <p>I built a small company network in VirtualBox, with a Windows Server 2022 domain controller and a Windows 10 workstation, and used it to solve real help desk tickets.</p>
+        </div>
+        <div class="project-body">
+          <div>
+            <h4>What I did</h4>
+            <ul>
+              <li>Created the domain <strong>lab.local</strong> with departments (OUs), users and security groups.</li>
+              <li>Joined a Windows 10 PC to the domain.</li>
+              <li>Resolved help desk tickets: <strong>password resets, account unlocks, disabled accounts and department transfers</strong>, each tested from the user's PC.</li>
+              <li>Configured <strong>Group Policy</strong>: an account lockout rule and an H: drive mapped automatically for the HR team, with least-privilege permissions.</li>
+            </ul>
+            <p class="story"><strong>Problem I solved:</strong> the PC couldn't join the domain. I checked step by step (<code>ipconfig /all</code>, <code>ping</code>, <code>nslookup</code>) and found it was using the wrong DNS server. I also traced repeated VM freezes to a hypervisor conflict by reading the VirtualBox logs.</p>
+            <ul class="chips">
+              <li>Active Directory</li><li>Group Policy</li><li>Windows Server 2022</li><li>DNS</li><li>VirtualBox</li>
+            </ul>
+            <a class="btn btn-outline" href="https://github.com/DECKICHO/active-directory-helpdesk-lab" target="_blank" rel="noopener">Read the full write-up on GitHub →</a>
+          </div>
+          <div class="shots">
+            <figure>
+              <img src="img/ad-group-members.png" alt="Active Directory Users and Computers showing the Sales Team security group and its members" loading="lazy">
+              <figcaption>Security groups in Active Directory Users and Computers.</figcaption>
+            </figure>
+            <figure>
+              <img src="img/ad-h-drive.png" alt="Windows 10 File Explorer showing the HR Files H: network drive mapped by Group Policy" loading="lazy">
+              <figcaption>The HR drive (H:), mapped automatically by Group Policy.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <p class="section-intro">What I've learned through Security+ and practiced in my labs.</p>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Security operations</h3>
+          <ul>
+            <li>Splunk (SIEM) and SPL searches</li>
+            <li>Windows Event Log analysis</li>
+            <li>Incident response process and reporting</li>
+            <li>Detection alerts and dashboards</li>
+            <li>Windows audit policy</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>IT support</h3>
+          <ul>
+            <li>Active Directory users, groups and OUs</li>
+            <li>Password resets, unlocks, account changes</li>
+            <li>Group Policy</li>
+            <li>Windows Server 2022 and Windows 10</li>
+            <li>Joining computers to a domain</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Troubleshooting &amp; tools</h3>
+          <ul>
+            <li>DNS and network checks: ipconfig, ping, nslookup</li>
+            <li>PowerShell and Command Prompt</li>
+            <li>VirtualBox</li>
+            <li>Reading logs to find root causes</li>
+            <li>Time sync (w32tm)</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Security concepts (Security+)</h3>
+          <ul>
+            <li>Threats and vulnerabilities</li>
+            <li>Security controls</li>
+            <li>Identity and access management</li>
+            <li>Least privilege</li>
+            <li>Risk management</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Professional</h3>
+          <ul>
+            <li>Customer service</li>
+            <li>Clear communication</li>
+            <li>Documentation</li>
+            <li>Following procedures</li>
+            <li>Attention to detail</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="alt">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <p class="section-intro">Customer-facing and operations work in the U.S. and in Côte d'Ivoire.</p>
+      <ol class="timeline">
+        <li>
+          <h3>Delivery Driver (Independent Contractor), Spark Driver / Walmart</h3>
+          <p class="meta">Jan 2026 – Present · Scott AFB area, IL</p>
+          <p>I manage my own schedule and deliveries through the Spark app, complete orders accurately and on time, and resolve delivery issues with customers professionally.</p>
+        </li>
+        <li>
+          <h3>Warehouse Associate (Inbound), Amazon Air</h3>
+          <p class="meta">Jun 2024 – Jan 2026</p>
+          <p>I received and processed inbound air cargo using handheld scanners and warehouse management systems, in a high-volume, time-sensitive operation with strict safety and accuracy procedures.</p>
+        </li>
+        <li>
+          <h3>Warehouse Associate, DHL eCommerce</h3>
+          <p class="meta">Nov 2023 – Jun 2024</p>
+          <p>I picked, packed and received shipments using scanners and computer systems to keep inventory accurate, and met daily production targets.</p>
+        </li>
+        <li>
+          <h3>Warehouse Associate, Cardinal Health</h3>
+          <p class="meta">Apr 2023 – Oct 2023</p>
+          <p>I handled products under strict accuracy and compliance procedures, using scanners and inventory systems.</p>
+        </li>
+        <li>
+          <h3>Legal Consultant (Part-time), Diabaté &amp; Co (law firm)</h3>
+          <p class="meta">Aug 2021 – Sep 2022 · Abidjan, Côte d'Ivoire</p>
+          <p>I advised clients before they entered business agreements with partners, explaining the legal risks and procedures in clear terms. I examined, drafted and reviewed contracts, and helped clients prepare their legal documentation.</p>
+        </li>
+        <li>
+          <h3>Customer Service Advisor, PCCI Group</h3>
+          <p class="meta">Dec 2020 – Mar 2022 · Abidjan, Côte d'Ivoire</p>
+          <p>I helped customers with their questions and problems, explaining solutions clearly and patiently.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Certifications & Education -->
+  <section id="credentials">
+    <div class="wrap">
+      <h2>Certifications &amp; education</h2>
+      <p class="section-intro">Security training in the U.S., and two law degrees from Côte d'Ivoire.</p>
+      <div class="cred-grid">
+        <div class="cred">
+          <h3>CompTIA Security+ (ce)</h3>
+          <p>2026</p>
+        </div>
+        <div class="cred">
+          <h3>Onward to Opportunity: Cybersecurity Program</h3>
+          <p>Syracuse University, D'Aniello Institute for Veterans and Military Families · May–Sept 2026</p>
+        </div>
+        <div class="cred">
+          <h3>Master 2, Business Law</h3>
+          <p>Institut Universitaire d'Abidjan, Côte d'Ivoire · 2020</p>
+        </div>
+        <div class="cred">
+          <h3>Master 1, Private &amp; Tax Law</h3>
+          <p>Université Félix Houphouët-Boigny, Côte d'Ivoire · 2019</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let's talk</h2>
+      <p>I'm looking for a Help Desk, IT Support or SOC Analyst Tier 1 role, remote or in the St. Louis area. Thank you for visiting. I'd be glad to hear from you.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:ferolefrandy1.77@gmail.com">Email me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/deckicho-nzoche-ahoua-3a7967186" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/DECKICHO" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="Deckicho-Nzoche-Ahoua-Resume.pdf" download>Resume (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Deckicho Nzoche Ahoua</div>
+</footer>
+
+</body>
+</html>
